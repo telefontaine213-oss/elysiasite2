@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Elysia SMP</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <style>
+    /* Formulaire stylé */
+    .contact-form {
+      max-width: 600px;
+      margin: 3rem auto;
+      padding: 2rem;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 20px;
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 25px rgba(0,0,0,.4);
+      animation: fadeInUp .9s ease;
+    }
+    .contact-form h2 {
+      text-align: center;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    .contact-form p {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+    .contact-form label {
+      display: block;
+      font-weight: 600;
+      margin: 0.6rem 0 0.2rem;
+    }
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 0.9rem 1rem;
+      border: none;
+      border-radius: 12px;
+      outline: none;
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      font-size: 1rem;
+    }
+    .contact-form input:focus,
+    .contact-form textarea:focus {
+      background: rgba(255,255,255,0.2);
+      box-shadow: 0 0 8px #34d399;
+    }
+    .contact-form textarea {
+      resize: none;
+      min-height: 140px;
+    }
+    .contact-form button {
+      margin-top: 1.5rem;
+      width: 100%;
+      padding: 1rem;
+      border: none;
+      border-radius: 14px;
+      background: linear-gradient(135deg,#34d399,#59ff87);
+      color: #02160c;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+    .contact-form button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 15px rgba(0,0,0,.3);
+    }
+  </style>
+</head>
+<body>
+  <header class="header glass">
+    <nav class="nav container">
+      <a class="brand" href="index.html">Elysia <span>SMP</span></a>
+      <ul class="menu">
+        <li><a href="index.html#home">Accueil</a></li>
+        <li><a href="index.html#features">Fonctionnalités</a></li>
+        <li><a href="index.html#status">Statut</a></li>
+        <li><a href="index.html#community">Communauté</a></li>
+        <li><a href="reglement.html">Règlement</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="section container">
+    <h1 class="section-title">Contact</h1>
+    <p style="text-align:center">Une question, un bug, une suggestion ? Contacte-nous ci-dessous :</p>
+
+    <!-- Formulaire avec Formspree -->
+    <form class="contact-form" action="https://formspree.io/f/mvgboonl" method="POST">
+      <h2>Écris-nous ✉️</h2>
+      <p>Nous te répondrons le plus vite possible</p>
+
+      <label for="name">Pseudo / Nom</label>
+      <input type="text" id="name" name="Nom" placeholder="Ton pseudo Minecraft" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="Email" placeholder="ton@email.com" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="Message" placeholder="Explique ta demande..." required></textarea>
+
+      <button type="submit">Envoyer</button>
+    </form>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-brand">
+      <h3>Elysia SMP</h3>
+      <p>Serveur Minecraft France — Vanilla+ & PVP</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="reglement.html">Règlement</a></li>
+      <li><a href="index.html#shop">Boutique</a></li>
+      <li><a href="index.html#status">Statut</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <p class="copyright">© 2025 Elysia. Non affilié à Mojang.</p>
+  </footer>
+</body>
+</html>

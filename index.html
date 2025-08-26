@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elysia SMP — Vanilla+ • PVP • Communauté</title>
+  <meta name="description" content="Elysia SMP — Minecraft Vanilla+ avec PVP, hôtel de vente, shop, têtes des joueurs et plus. Rejoins l'aventure sur Java & Bedrock !" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+  <canvas id="bg-canvas" class="bg-canvas" aria-hidden="true"></canvas>
+  <header class="header glass">
+    <nav class="nav container">
+      <a class="brand" href="#home">Elysia <span>SMP</span></a>
+      <button class="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="menu">
+        <li><a href="#home">Accueil</a></li>
+        <li><a href="#features">Fonctionnalités</a></li>
+        <li><a href="#status">Statut</a></li>
+        <li><a href="#community">Communauté</a></li>
+        <li><a href="reglement.html">Règlement</a></li>
+        <li><a href="contact.html">Contact</a></li> <!-- ✅ Bouton Contact corrigé -->
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-content">
+        <h1 class="title reveal-up">Elysia SMP</h1>
+        <p class="subtitle reveal-up delay-1">Vanilla+ • PVP • Hôtel de vente • Shop • Têtes des joueurs • Et plus</p>
+        <div class="cta-row reveal-up delay-2">
+          <div class="ip-card glass">
+            <div class="ip">
+              <strong>Java</strong>
+              <code id="java-ip">play-elysiasmp.fr:25626</code>
+            </div>
+            <button class="btn copy" data-copy-target="#java-ip">Copier</button>
+          </div>
+          <div class="ip-card glass">
+            <div class="ip">
+              <strong>Bedrock</strong>
+              <code id="bedrock-ip">play-elysiasmp.fr:25626</code>
+            </div>
+            <button class="btn copy" data-copy-target="#bedrock-ip">Copier</button>
+          </div>
+          <a class="btn primary" href="#status">Voir le statut</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section container">
+      <h2 class="section-title reveal-up">Pourquoi Elysia ?</h2>
+      <div class="grid-3">
+        <article class="card glass reveal-up delay-1">
+          <h3>Vanilla+</h3>
+          <p>Expérience survie pure, enrichie de petites features utiles. Pas d’items custom envahissants.</p>
+        </article>
+        <article class="card glass reveal-up delay-2">
+          <h3>Économie vivante</h3>
+          <p>Hôtel de vente & magasins joueurs : vends, achète, prospère.</p>
+        </article>
+        <article class="card glass reveal-up delay-3">
+          <h3>PVP maîtrisé</h3>
+          <p>Un SMP PVP, des arènes dédiées et des événements réguliers.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="status" class="section container">
+      <h2 class="section-title reveal-up">Statut du serveur</h2>
+      <div class="status-grid">
+        <article class="status-card glass reveal-up delay-1">
+          <header class="status-head">
+            <h3>Java</h3>
+            <span class="pill" id="java-online">• Test…</span>
+          </header>
+          <div class="status-body">
+            <div class="stat"><span>Adresse</span><code id="java-ip-inline">play-elysiasmp.fr:25626</code></div>
+            <div class="stat"><span>Joueurs</span><strong id="java-players">—</strong></div>
+            <div class="stat"><span>Ping</span><strong id="java-latency">—</strong></div>
+            <div class="players" id="java-heads"></div>
+          </div>
+          <footer class="status-foot">
+            <button class="btn ghost refresh" data-kind="java">Rafraîchir</button>
+          </footer>
+        </article>
+
+        <article class="status-card glass reveal-up delay-2">
+          <header class="status-head">
+            <h3>Bedrock</h3>
+            <span class="pill" id="bedrock-online">• Test…</span>
+          </header>
+          <div class="status-body">
+            <div class="stat"><span>Adresse</span><code id="bedrock-ip-inline">play-elysiasmp.fr:25626</code></div>
+            <div class="stat"><span>Joueurs</span><strong id="bedrock-players">—</strong></div>
+            <div class="stat"><span>Ping</span><strong id="bedrock-latency">—</strong></div>
+            <div class="players" id="bedrock-heads"></div>
+          </div>
+          <footer class="status-foot">
+            <button class="btn ghost refresh" data-kind="bedrock">Rafraîchir</button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <section id="community" class="section container">
+      <h2 class="section-title reveal-up">Rejoins la communauté</h2>
+      <div class="community grid-2">
+        <a class="card link-card glass reveal-up delay-1" href="https://discord.gg/elysiasmp" target="_blank" rel="noopener">
+          <h3>Discord</h3>
+          <p>Discuter, events, support — tout est ici.</p>
+        </a>
+        <a class="card link-card glass reveal-up delay-2" href="https://minecraftservers.org/server/677038" target="_blank" rel="noopener"> <!-- ✅ Bouton Vote corrigé -->
+          <h3>Voter</h3>
+          <p>Vote pour gagner des clés & récompenses.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-brand">
+      <h3>Elysia SMP</h3>
+      <p>Serveur Minecraft France — Vanilla+ & PVP</p>
+    </div>
+    <ul class="footer-links">
+      <li><a href="reglement.html">Règlement</a></li>
+      <li><a href="#status">Statut</a></li>
+      <li><a href="contact.html">Contact</a></li> <!-- ✅ Bouton Contact corrigé -->
+    </ul>
+    <p class="copyright">© 2025 Elysia. Non affilié à Mojang.</p>
+  </footer>
+
+  <script>
+    window.ELYSIA_CFG = {
+      java: "play-elysiasmp.fr:25626",
+      bedrock: "play-elysiasmp.fr:25626"
+    };
+  </script>
+  <script src="js/animations.js"></script>
+  <script src="js/status.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
